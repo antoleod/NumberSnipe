@@ -1,5 +1,5 @@
 // Template: vite.config.ts fills in the version and file list at build time.
-const CACHE = 'numbersnipe-e258938b7f66';
+const CACHE = 'numbersnipe-e258938b7f66-c';
 const FILES = [
   "./",
   "assets/casalu-70bNS4lL.webp",
@@ -7,7 +7,7 @@ const FILES = [
   "assets/es-D_5CLrao.js",
   "assets/flowlyne-Cacf8cZg.webp",
   "assets/fr-wGEMBqry.js",
-  "assets/index-ArLAJPV0.js",
+  "assets/index-cdb71a4f.js",
   "assets/index-XYEI8cE5.css",
   "assets/lenaland-Z7oouHgK.webp",
   "assets/nl-C_VBmywz.js",
