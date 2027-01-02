@@ -1,17 +1,19 @@
 // Template: vite.config.ts fills in the version and file list at build time.
-const CACHE = 'numbersnipe-e258938b7f66-c';
+const CACHE = 'numbersnipe-aa389fe73fa6';
 const FILES = [
   "./",
   "assets/casalu-70bNS4lL.webp",
-  "assets/de-B62eVRGC.js",
-  "assets/es-D_5CLrao.js",
+  "assets/de-DkCig8pu.js",
+  "assets/es-Bvhr6XUd.js",
   "assets/flowlyne-Cacf8cZg.webp",
-  "assets/fr-wGEMBqry.js",
-  "assets/index-cdb71a4f.js",
-  "assets/index-XYEI8cE5.css",
+  "assets/fr-DhS1L2l0.js",
+  "assets/index-4VNzK0yk.js",
+  "assets/index-sRtix9s9.css",
   "assets/lenaland-Z7oouHgK.webp",
-  "assets/nl-C_VBmywz.js",
+  "assets/nl-B3jz6BSL.js",
+  "assets/panel-C9W2b_HV.js",
   "assets/recreo-C_iVTUuK.webp",
+  "assets/remote-cO4hw_kj.js",
   "icons/apple-touch-icon.png",
   "icons/numbersnipe-192.png",
   "icons/numbersnipe-512.png",
